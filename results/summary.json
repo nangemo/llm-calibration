@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 0,
+  "results": {
+    "ARC-Easy": {
+      "n": 100,
+      "accuracy": 0.64,
+      "mean_confidence": 0.7353453636169434,
+      "mean_letter_mass": 0.9871189504861831,
+      "brier": 0.4385305643081665,
+      "ece": 0.11452514857053755
+    },
+    "ARC-Challenge": {
+      "n": 100,
+      "accuracy": 0.39,
+      "mean_confidence": 0.6495864987373352,
+      "mean_letter_mass": 0.9805533549189568,
+      "brier": 0.7578811049461365,
+      "ece": 0.2595864859223366
+    }
+  }
+}
